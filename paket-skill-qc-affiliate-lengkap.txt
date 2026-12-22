@@ -1,0 +1,360 @@
+PAKET LENGKAP SKILL + QC AFFILIATE NARA
+Hijab Bergo Two Tone + JEINA One Set
+Disusun 18 Desember 2026
+
+============================================================
+1. KEPUTUSAN TERKINI YANG MENGIKAT
+============================================================
+- Berhenti upload sampai kuota video reset 21 Des 2026 jam 21.13 WIB,
+  karena user takut paket darurat edit ulang kena duplikat.
+  Paket darurat TIDAK dipakai/dikirim lagi.
+- Produksi video baru pertama: 21 Des 2026 jam 21.30 WIB,
+  untuk batch posting 22 Des 2026.
+- Mulai produksi itu: 3 hijab bergo two tone + 2 JEINA one set per hari,
+  total 5 video/hari, tepat 20 detik, pola slot:
+  08.00 hijab / 12.00 JEINA / 16.00 hijab / 19.00 JEINA / 21.00 hijab (WIB).
+  Video yang sama diupload user ke TikTok + Shopee.
+  Ara tidak upload sendiri.
+- Tes hijab model baru Jain (Shadow Grey) hanya 1 video terpisah,
+  HANYA setelah batch 22 Des lengkap 5/5 lolos QC.
+  Tidak masuk 5 slot harian. Harga/bahan Jain belum diberikan user,
+  jadi tidak boleh disebut/dikarang.
+- Pedesaan hanya bila kuota tersisa setelah 5 affiliate lengkap.
+  Frekuensi pedesaan setelah reset masih menunggu pilihan user.
+- Aturan terkunci user selalu menang di atas default skill apa pun.
+
+============================================================
+2. DAFTAR SKILL AFFILIATE YANG DIPAKAI
+============================================================
+Catatan jujur: skill adalah panduan prompt/QC/workflow,
+bukan mesin generate baru dan bukan jaminan wajah terkunci sempurna.
+
+A. SKILL INTI PRODUKSI NARA
+1. realistic_portrait_video
+   ~/workspace/custom-skills/realistic_portrait_video/SKILL.md
+   Konsistensi wajah Nara, kulit natural berpori anti-plastik,
+   ekspresi mikro, blinking tidak beraturan, gerakan alami,
+   rasa kamera HP/UGC, character passport diulang di prompt,
+   peran tiap foto referensi dinyatakan jelas.
+
+2. nara_motion_qc
+   ~/workspace/custom-skills/nara_motion_qc/SKILL.md
+   QC video Nara: hijab persis contoh, tanpa logo/cacat,
+   gerakan promosi padat, sambungan klip mulus, cek sebelum kirim.
+
+3. generated_video_delivery_qc
+   ~/workspace/custom-skills/generated_video_delivery_qc/SKILL.md
+   Perencanaan kuota, keyframe dulu, QC frame tiap 1 detik,
+   cek durasi/audio/lip-sync/tangan/hook, encode aman dibuka di HP,
+   laporan jujur hanya cek yang benar-benar dilakukan.
+
+4. frio_muse_ugc_video
+   ~/workspace/custom-skills/frio_muse_ugc_video/SKILL.md
+   Workflow UGC jualan: script -> foto referensi -> master portrait
+   satu sumber biar wajah tidak drift -> shot list -> first frame
+   -> generate klip -> edit. Koreksi user jadi aturan tertulis.
+
+5. frio_photo_reverse_prompt
+   ~/workspace/custom-skills/frio_photo_reverse_prompt/SKILL.md
+   Ubah foto referensi jadi prompt detail: orang, styling,
+   rasa kamera HP, ruangan, pertahankan ketidaksempurnaan wajar,
+   vertikal 9:16.
+
+B. SKILL PENDUKUNG ANGLE / HOOK / KONTEN
+6. awesome_ad_angle_multiplier
+   Perbanyak angle iklan yang benar-benar beda buat anti-duplikat.
+7. awesome_ad_creative
+   Tulis/nilai hook dan angle, iterasi dari data view/klik/sales.
+8. awesome_broll_planning
+   Rencanakan B-roll dan shot list dari script.
+9. awesome_claude_real_video
+   Bedah video contoh/kompetitor dari keyframe dan transkrip.
+10. awesome_content_creator
+    Caption, keyword SEO, kalender konten.
+11. awesome_short_form_video
+    Video pendek: safe zone, hook 1-2 detik, pacing, audio.
+12. awesome_social_content
+    Strategi konten per platform TikTok/Shopee.
+13. awesome_video_content_strategist
+    Strategi seri konten dan pipeline video pendek mingguan.
+14. awesome_video_gen_prompting
+    Kosakata prompt video AI: subjek, gerakan, scene, kamera.
+15. awesome_video_storytelling
+    Struktur script pemecahan masalah: hook, masalah, bukti, CTA.
+    (Semua awesome_* di ~/workspace/custom-skills/<nama>/SKILL.md)
+
+C. DOKUMEN KERJA PENDAMPING
+- Character sheet Nara:
+  ~/workspace/goals/video-afiliate-hijab-harian/hidden_files/nara-character-sheet.md
+- Rencana batch baru 22 Des:
+  ~/workspace/proactivity/rencana-batch-baru-22des-2026.txt
+- Riset referensi affiliate + analisis video contoh user:
+  ~/workspace/proactivity/riset-referensi-affiliate-18des-2026.txt
+- Log view/klik/penjualan:
+  ~/workspace/proactivity/log-view-penjualan-2produk.txt
+
+============================================================
+3. FORMAT TERKUNCI TIAP VIDEO
+============================================================
+- Tepat 20,000 detik, vertikal 720x1280.
+- Nara ngomong langsung ke kamera, audio native generator,
+  lip-sync pas. Bukan dubbing di atas mulut diam.
+- Script padat enerjik 56-60 kata, bahasa ngobrol kalimat pendek,
+  bicara mulai detik pertama sampai >=19,5 detik,
+  ekor diam tidak lebih dari 0,5 detik, tanpa hening 1 detik di tengah.
+- Hook teks besar 5-9 kata di 0-3 detik, ditambah saat editing
+  (bukan oleh generator) supaya ejaan persis.
+  Hook wajib menyebut masalah penonton, bukan cuma produk/warna.
+- Cover/frame pertama berteks hook, wajah + produk jelas,
+  tangan menyentuh produk sejak frame pertama.
+- TANPA subtitle/tulisan bergerak di bawah.
+- TANPA sound tren di video keranjang kuning.
+- TANPA logo/watermark/teks acak dari generator.
+- Akhir senyum ke kamera, TANPA menunjuk keranjang. CTA diucapkan.
+- Struktur wajib pemecahan masalah:
+  1) masalah spesifik di hook + kalimat pertama
+  2) solusi produk + bukti visual gerakan menyentuh detail
+  3) alasan beli konkret yang terbukti
+  4) CTA beda tiap video, sebut warna slot itu
+- Caption: keyword yang bisa dicari + pertanyaan pemancing komentar
+  + hashtag relevan. Sertakan komentar pin berupa pertanyaan.
+
+============================================================
+4. PRODUK: SPESIFIKASI + LARANGAN KLAIM
+============================================================
+A. HIJAB BERGO BANDANA TWO TONE (3/hari)
+- Bahan: jersey Zoya. Harga ucapkan: "20 ribuan".
+- Instan, bandana/ciput two tone jelas melintang di dahi,
+  drape depan simetris lebar menutup dada/bahu.
+- Bentuk, lebar bandana, warna bandana + warna drape PERSIS
+  foto contoh varian itu. Tanpa logo/label/lis tepi.
+- Bukan pashmina asimetris, bukan fitted lace-bandana.
+  Tali samping tidak menjuntai kaku di depan dada.
+- Framing medium pinggang ke atas, wajah sekitar 1/3 frame,
+  bukan close-up.
+- Warna bergilir: Abu / Hitam-mauve / Krem-pink /
+  Dusty maroon / Espresso. 3 warna beda per hari, urutan digeser.
+- Outfit beda tiap video, harmonis dengan warna hijab + background,
+  tidak mengulang kombinasi hari sebelumnya.
+
+B. JEINA ONE SET (2/hari)
+- JEINA Setelan Rayon Twill All Size.
+- Kerah kancing depan, dada kerut/ruffle, lengan kerut/balon,
+  kulot lebar senada. Framing full body + gerakan mundur reveal
+  supaya satu set terlihat utuh.
+- Harga ucapkan: "50 ribuan", JANGAN "59 ribuan".
+  Hook boleh tetap "50 RIBUAN", frasa harga tengah script
+  BEDA tiap video, bergilir:
+  ramah kantong / gak bikin kantong bolong / bersahabat /
+  kelihatan mahal harganya merakyat /
+  budget aman tampilan tetap mewah.
+- Warna bergilir: Dusty pink / Denim / Burgundy / Sage / Mahogany.
+  2 warna beda per hari, urutan digeser.
+- Hijab pendamping beda tiap video dan beda dari warna JEINA
+  yang sama di batch sebelumnya.
+
+C. LARANGAN KLAIM (jangan dikarang)
+- Jangan klaim adem, antikusut, busui, lingkar dada, batas berat badan,
+  stok menipis, promo berakhir, anti-licin, atau fitur lain
+  yang tidak diberikan user/terbukti di screenshot produk.
+- Rating 4.8 dan 2.957 terjual JEINA hanya dari screenshot user,
+  pakai hati-hati sebagai bukti sosial bila perlu.
+
+============================================================
+5. KARAKTER NARA + VISUAL
+============================================================
+- Wajah Nara tidak boleh berubah antarvideo. QC vs foto referensi Nara
+  dan video Abu ngomong yang disetujui user.
+  Kalau jadi orang lain/lebih polos/lebih muda: regen atau tahan,
+  jangan kirim.
+- Natural realistis, kulit berpori, makeup tipis,
+  tanpa beauty filter/plastik/porselen/CGI.
+- Mata cokelat natural, berkedip wajar, gerakan mikro.
+- Gaya UGC super realistis: ruangan lived-in (bukan studio/katalog/
+  showroom mewah), cahaya jendela hangat, rasa HP rumahan,
+  sedikit gerakan handheld wajar, lipatan kain realistis.
+- Gerakan promosi padat, ganti tiap 1-2 detik, urutan beda tiap video:
+  sentuh/pegang produk, tengok kanan lalu kiri,
+  rapikan bandana/drape atau kerah/kerut/lengan/kulot,
+  pose/putar/langkah, akhir senyum.
+  Tangan menyentuh detail PERSIS saat detail itu disebut.
+
+============================================================
+6. SUARA NATURAL ALA VIDEO CONTOH USER
+============================================================
+- Script bahasa ngobrol: kalimat pendek, kata sehari-hari,
+  sedikit pengulangan wajar, bukan bahasa iklan rapi/announcer.
+- Prompt suara wajib: perempuan Indonesia muda ngomong spontan
+  ke kamera HP, mulai bicara detik pertama, napas kecil +
+  jeda mikro tidak beraturan antarfrasa, tempo-volume naik turun,
+  penekanan di masalah/harga/warna, suara dekat mic HP +
+  room tone ruangan asli, BUKAN studio terlalu bersih.
+- Ekspresi hidup mengikuti penekanan: alis naik, angguk kecil,
+  lirik produk lalu balik kamera, senyum berubah.
+- Tetap: suara sampai >=19,5 detik, ekor diam <=0,5 detik,
+  tanpa hening panjang di tengah.
+- Jujur: bisa mendekati natural, tidak dijanjikan persis manusia asli.
+  Intonasi/lip-sync antar 2 segmen bisa berubah dan terasa AI.
+  Bila kaku: perbaiki script/prompt intonasi dulu,
+  regen hanya cacat parah (hemat kuota).
+
+============================================================
+7. ANTI-DUPLIKAT TOTAL (BACKGROUND SELALU BEDA)
+============================================================
+- Sebelum generate: baca batch hari sebelumnya,
+  buat tabel perbandingan per slot.
+- SEMUA aspek beda antarvideo hari ini DAN vs batch sebelumnya:
+  background/tempat (5 ruangan lived-in berbeda per hari),
+  produk/warna, outfit/hijab pendamping, angle/masalah,
+  hook, script, urutan gerakan, caption, komentar pin,
+  CTA, frasa harga, urutan warna.
+- Satu aspek persis sama dengan batch sebelumnya =
+  ubah rencana SEBELUM generate, jangan buang kuota.
+- Background tidak boleh studio/katalog yang sama terus.
+  Contoh ruangan: ruang tamu sofa, dapur dekat jendela,
+  kamar tidur, balkon tanaman, ruang makan kayu, teras dalam,
+  sudut lemari, dinding bata, gazebo — selalu digeser tiap hari.
+- Edit ulang footage lama (hook/crop/flip/warna baru) TIDAK
+  menjamin bebas duplikat karena adegan + suara sama.
+  Itu sebabnya upload dijeda sampai video baru bisa dibuat.
+
+============================================================
+8. CARA PRODUKSI HEMAT KUOTA
+============================================================
+- Kuota video mingguan perkiraan ~100 segmen/minggu
+  (dari pemakaian kita, bukan angka resmi sistem).
+  Affiliate 5 video x 2 segmen x 7 hari = 70 segmen/minggu.
+- Urutan: keyframe gambar dulu (Nara + foto produk,
+  background slot itu, framing slot itu)
+  -> QC keyframe dijejerkan vs foto contoh varian + wajah Nara
+  -> baru animate 2 segmen per video.
+  Generate langsung tanpa keyframe cenderung close-up
+  dan merusak bentuk produk.
+- Selesaikan satu slot utuh urut jam upload sebelum slot berikutnya,
+  supaya kalau kuota habis slot awal tetap utuh.
+  Segmen 2 mulai dari keadaan akhir segmen 1.
+- Selesaikan kelima slot dulu. Regen hanya cacat parah,
+  setelah kelima slot dicoba. Kesalahan teks diperbaiki di editing,
+  bukan regen.
+- Kena limit kuota: berhenti, jangan retry beruntun,
+  laporkan jujur slot mana utuh dan mana belum.
+- Pedesaan hanya setelah affiliate lengkap + kuota tersisa.
+  Video pedesaan tetap 2 segmen generate (user menolak loop hemat).
+
+============================================================
+9. CHECKLIST QC KETAT — SEBELUM DIKIRIM KE USER
+============================================================
+Jangan kirim video cacat. Kalau tidak bisa diperbaiki,
+katakan terus terang kekurangannya. Jangan klaim "lolos QC ketat"
+kalau tiap poin di bawah belum benar-benar dicek.
+
+A. QC RENCANA (sebelum generate)
+[ ] Tabel anti-duplikat vs batch sebelumnya selesai, semua aspek beda
+[ ] Background 5 ruangan berbeda, beda dari hari sebelumnya
+[ ] Hook 5-9 kata menyebut masalah spesifik
+[ ] Script 56-60 kata terhitung, struktur masalah->solusi->alasan->CTA
+[ ] Frasa harga beda tiap video; JEINA 50 ribuan, hijab 20 ribuan
+[ ] Tidak ada klaim tak terbukti
+[ ] Caption + komentar pin beda tiap video
+
+B. QC KEYFRAME
+[ ] Wajah = Nara (vs foto referensi), natural berpori, bukan orang lain
+[ ] Produk persis contoh varian: hijab = lebar/warna bandana,
+    bentuk drape simetris menutup dada;
+    JEINA = kerah, kancing, kerut dada, kerut lengan, kulot, warna
+[ ] Framing benar: hijab pinggang ke atas wajah 1/3 frame;
+    JEINA full body satu set terlihat
+[ ] Background + outfit sesuai rencana slot itu, lived-in, bukan studio
+[ ] Tanpa logo/label/teks acak di produk/background
+
+C. QC VIDEO (frame tiap 1 detik + frame pertama/terakhir/sambungan)
+[ ] Wajah tetap Nara sepanjang video, tidak drift jadi orang lain
+[ ] Bentuk/warna produk tetap persis contoh, tidak berubah di segmen 2
+[ ] Lip-sync pas di awal, tengah, akhir
+[ ] Suara jelas, natural, sampai >=19,5 detik, ekor diam <=0,5 detik
+[ ] Tangan/jari normal, jumlah tangan benar, tanpa artefak/warp
+[ ] Gerakan padat beda urutan, sentuh detail saat disebut,
+    akhir senyum tanpa menunjuk keranjang
+[ ] Hook teks ejaan persis, terbaca, tidak menutup wajah/produk,
+    aman dari UI TikTok/Shopee; cover berteks
+[ ] TANPA subtitle, tanpa sound tren, tanpa logo/watermark
+[ ] Sambungan 2 segmen mulus/tidak terlihat, terasa satu video utuh
+[ ] Gaya UGC realistis, bukan studio/plastik
+
+D. QC FILE FINAL (ffprobe + dengar audio penuh)
+[ ] Durasi tepat 20,000 detik
+[ ] 720x1280, H.264 yuv420p, 30fps CFR, AAC stereo, faststart
+    (encode aman dibuka di HP user)
+[ ] Audio benar-benar didengar penuh, bukan cuma cek gelombang
+[ ] Nama file jelas per slot jam + produk + warna
+[ ] Caption.txt/paket upload: checklist label AI di baris PALING ATAS
+
+E. QC BATCH (5 video sekaligus)
+[ ] 3 hijab + 2 JEINA, pola slot benar, warna beda semua
+[ ] Background/hook/script/gerakan/caption/CTA/frasa harga
+    beda semua antarvideo dan vs batch sebelumnya
+[ ] Setiap video pemecahan masalah, bukan cuma pamer warna
+[ ] Log view/penjualan diperbarui; warna/slot pemicu sale
+    tidak ditebak bila data tidak menunjukkan
+
+============================================================
+10. CHECKLIST UPLOAD (PALING ATAS TIAP PAKET UPLOAD)
+============================================================
+User kadang lupa centang label AI, jadi checklist ini selalu
+di baris paling atas paket upload, sebelum caption slot pertama:
+[ ] Centang label AI-generated
+[ ] Disclosure komersial/affiliate aktif
+[ ] Keranjang kuning produk + warna slot itu tampil
+[ ] Tanpa sound tren
+[ ] Upload di slotnya: 08.00 / 12.00 / 16.00 / 19.00 / 21.00 WIB
+    ke TikTok + Shopee
+
+============================================================
+11. DATA PENJUALAN (JANGAN DITEBAK)
+============================================================
+- JEINA terjual 1 pada 16 Des 2026, GMV Rp123,6K,
+  238 impresi, 10 klik. Warna/slot/platform pemicu tidak diketahui.
+- Hijab bergo two tone terjual 1 pada 17 Des 2026,
+  GMV komisi Rp28,9K, perkiraan komisi Rp2,7K.
+  Warna/slot/platform pemicu tidak diketahui.
+- View lama: one set 27-55, hijab 2-8 di TikTok.
+  Akun TikTok bersih, label AI sudah aktif,
+  traffic source video Sage semua 0 (bukan penalti akun).
+  Jangan tanya ulang cek akun/label AI.
+- User tidak bisa live, fokus Shopee + TikTok saja.
+  Jangan usulkan live, video lebih pendek, atau sound tren
+  sebagai perbaikan traffic.
+- User kirim screenshot hasil -> catat view/klik/sales ke log,
+  pakai data buat arahkan batch berikutnya.
+
+============================================================
+12. BANK HOOK (ADAPTASI, JANGAN COPY PERSIS KREATOR LAIN)
+============================================================
+Hijab:
+- BURU-BURU, HIJAB MASIH RIBET?
+- SATU HIJAB, DUA WARNA SEKALIGUS?
+- BANDANANYA BEDA WARNA, LUCU!
+- TAKUT BERGO KELIHATAN TUA?
+- PAGI DRAMA GARA-GARA HIJAB?
+- 20 RIBUAN DAPAT TWO TONE?
+- JIDAT LEBAR, BINGUNG PILIH HIJAB?
+- HIJAB GELAP BIKIN WAJAH KUSAM?
+- HIJAB MIRING BIKIN TIDAK PERCAYA DIRI?
+
+JEINA:
+- LEMARI PENUH, TETAP BINGUNG OUTFIT?
+- KELIHATAN MAHAL, 50 RIBUAN AJA?
+- BINGUNG MIX AND MATCH OUTFIT?
+- SATU SET LANGSUNG MATCHING!
+- TAKUT ONE SET KELIHATAN GEMUK?
+- ALL SIZE, TAKUT TIDAK MUAT?
+- OUTFIT HARIANMU KELIHATAN PUCAT?
+- BUDGET TERBATAS, MAU TAMPIL MAHAL?
+- MAU ELEGAN TAPI TAKUT TERLIHAT TUA?
+
+Pola referensi yang ditiru: frame pertama hasil akhir dipakai +
+tangan menyentuh produk, hook masalah 0-3 detik, bukti gerakan
+menyentuh bandana/drape atau kerut/kulot, harga di awal,
+CTA warna spesifik.
+Yang tidak ditiru: klaim tak terbukti, live, sound tren, subtitle,
+menunjuk keranjang, background studio katalog.

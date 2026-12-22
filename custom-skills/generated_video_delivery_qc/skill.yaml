@@ -1,0 +1,8 @@
+name: "generated_video_delivery_qc"
+title: "Generated Video Delivery QC"
+description: "Plan generated video batches around verified generation quota, then check the videos and batches against their references, sequence, audio rule, required variation, and phone-compatible delivery encode with frame and file evidence before sending them, reporting only the checks actually done."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

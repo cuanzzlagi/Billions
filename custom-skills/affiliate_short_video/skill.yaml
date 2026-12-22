@@ -1,0 +1,25 @@
+name: affiliate_short_video
+title: Assemble an affiliate short video from a winning model
+description: Research same-product winners and the account's own breakout video, then assemble an affiliate short with locked hook wording, approved voice, static timed text, and a verified audio mix.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:26715a5f-cd37-42f4-9fc5-9f56dbb8b04e
+  - message:1614b970-4d31-4f26-a926-38836f16cfbd
+  - message:c63900af-35e1-490d-ac56-274e38044383
+  - message:f0acde02-c53e-41e7-b434-18f816aadf11
+  - message:50c5e5f1-477c-46f0-a154-1a313e3ede32
+  - message:d0847e90-dd2d-42c7-b8a4-aa9e7fcccc62
+  - message:c26e3431-6cc9-4413-a205-49deda4627e2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Zero affiliate short deliveries in the window with scrolling bottom text the user did not ask for, text running past the end of the video, an inaudible music track under the voice, or a generic comment-bait ending, and zero repeat requests to research the same product model before a render.
+    window_days: 30
+  needs_review: false
+  rationale: 'One affiliate product video took roughly thirty correction rounds on 2026-12-15. The user asked for same-product research first (message:26715a5f-cd37-42f4-9fc5-9f56dbb8b04e) and repeated the research request several times, including message:f0acde02-c53e-41e7-b434-18f816aadf11, because delivered versions did not show the winning model. Bottom text was rendered as a scrolling marquee that had not finished when the video ended, and the user corrected it three times (message:1614b970-4d31-4f26-a926-38836f16cfbd, message:c63900af-35e1-490d-ac56-274e38044383). Voice takes iterated one at a time for pace and stiffness until the user asked for a sample first (message:50c5e5f1-477c-46f0-a154-1a313e3ede32), a generic comment-bait ending was inserted against the account breakout model (message:d0847e90-dd2d-42c7-b8a4-aa9e7fcccc62), and a platform variant shipped with music the user could not hear at all (message:c26e3431-6cc9-4413-a205-49deda4627e2). I searched existing skills for affiliate short hook and call to action, voiceover caption sync, and viral product research first: the matches were simpul_vault_hook, karaoke caption skills, write_hook, and yt_shorts, none of which covers researching a same-product model before rendering, static timed bottom text, voice sample approval, or verifying music audibility under a voice. Other candidates were checked and deferred: the failed cron runs were user-action pauses on Facebook, Google, Polyester, and make.fun plus tool failures with no error detail, the stock answer that named already-aired items and the claim check the user prompted are covered by the recurring_task_launch stock and reporting rules updated on 2026-12-14 and still inside their measurement window, the ambiguous cover wording is a single instance already locked in standing memory, the external verifier loop that the user abandoned is a one-off challenge format, and both amendments still match their shipped base revisions (social_publishing 402987ca, facebook_cli 9683bf24) with needs_review false.'
+  review_after: 2027-01-14T07:18:00+00:00
+  reviewed_at: 2026-12-15T07:18:00+00:00
+  run_id: sirun_affiliate_short_video_20261215
